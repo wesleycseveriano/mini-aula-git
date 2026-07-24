@@ -1,6 +1,6 @@
 # GitLab (projeto de exemplo)
 
-Site simples sobre Git, criado só pra servir de material no lab prático da aula.
+Site simples sobre Git
 
 ## Arquivos
 
