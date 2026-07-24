@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprenda Git</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Git<span>Lab</span></div>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.php">Sobre</a></li>
+        <li><a href="contato.php">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Controle de versão sem mistério</h1>
+    <p>Essa página é só um exemplo pra praticar Git: init, add, commit, branch, push, pull e PR.</p>
+  </section>
+
+  <section class="conteudo">
+    <h2>O que é Git?</h2>
+    <p>
+      Git é um sistema de controle de versão. Ele guarda o histórico de tudo que você
+      já mudou no seu código, e permite voltar a qualquer ponto do tempo quando precisar.
+    </p>
+
+    <h2>Por que usar?</h2>
+    <ul>
+      <li>Histórico completo de todas as mudanças</li>
+      <li>Trabalho em paralelo com branches</li>
+      <li>Colaboração em equipe sem sobrescrever o trabalho de ninguém</li>
+      <li>Reverter erros com facilidade</li>
+    </ul>
+
+    <h2>Comandos básicos</h2>
+    <table>
+      <tr><th>Comando</th><th>O que faz</th></tr>
+      <tr><td><code>git init</code></td><td>Cria um repositório novo</td></tr>
+      <tr><td><code>git add .</code></td><td>Manda mudanças pra staging</td></tr>
+      <tr><td><code>git commit -m "msg"</code></td><td>Salva um ponto no histórico</td></tr>
+      <tr><td><code>git push</code></td><td>Envia commits pro remoto</td></tr>
+      <tr><td><code>git pull</code></td><td>Traz mudanças do remoto</td></tr>
+    </table>
+  </section>
+
+  <footer>
+    <p>Feito durante o lab de Git &mdash; <span id="ano"></span></p>
+  </footer>
+
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
